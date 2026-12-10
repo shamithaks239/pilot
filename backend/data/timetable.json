@@ -1,0 +1,21 @@
+[
+  {"day": "Mon", "start": "08:00", "end": "09:00", "title": "Probability & Statistics", "venue": "NR-121"},
+  {"day": "Mon", "start": "09:00", "end": "10:00", "title": "Operations Research", "venue": "NR-122"},
+  {"day": "Mon", "start": "14:00", "end": "17:00", "title": "Algorithms Lab", "venue": "CSE Lab"},
+
+  {"day": "Tue", "start": "10:00", "end": "11:00", "title": "Engineering Economics", "venue": "NC-142"},
+  {"day": "Tue", "start": "11:00", "end": "12:00", "title": "Probability & Statistics", "venue": "NR-121"},
+  {"day": "Tue", "start": "15:00", "end": "16:00", "title": "Operations Research", "venue": "NR-122"},
+
+  {"day": "Wed", "start": "08:00", "end": "09:00", "title": "Engineering Economics", "venue": "NC-142"},
+  {"day": "Wed", "start": "09:00", "end": "10:00", "title": "Algorithms", "venue": "NR-223"},
+  {"day": "Wed", "start": "14:00", "end": "16:00", "title": "Production Planning Lab", "venue": "ISE Lab"},
+
+  {"day": "Thu", "start": "09:00", "end": "10:00", "title": "Probability & Statistics", "venue": "NR-121"},
+  {"day": "Thu", "start": "10:00", "end": "11:00", "title": "Operations Research", "venue": "NR-122"},
+  {"day": "Thu", "start": "11:00", "end": "12:00", "title": "Algorithms", "venue": "NR-223"},
+
+  {"day": "Fri", "start": "08:00", "end": "09:00", "title": "Algorithms", "venue": "NR-223"},
+  {"day": "Fri", "start": "10:00", "end": "11:00", "title": "Engineering Economics", "venue": "NC-142"},
+  {"day": "Fri", "start": "12:00", "end": "13:00", "title": "Production Planning", "venue": "NR-224"}
+]

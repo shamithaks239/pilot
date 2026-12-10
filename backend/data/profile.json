@@ -1,0 +1,12 @@
+{
+  "name": "Student",
+  "day_start": "08:00",
+  "day_end": "23:00",
+  "meals": [
+    {"title": "Lunch", "start": "13:00", "end": "14:00"},
+    {"title": "Dinner", "start": "20:00", "end": "21:00"}
+  ],
+  "interests": ["internships", "hackathons", "coding", "startups"],
+  "study_block_max_min": 90,
+  "break_min": 10
+}

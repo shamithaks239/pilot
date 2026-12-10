@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "source": "gmail",
+    "sender": "Prof. R. Sharma",
+    "text": "Subject: Assignment 3 - Linear Programming\nDear students, Assignment 3 is due this Friday 11:59 PM on Moodle. It should take around 3 hours. No extensions."
+  },
+  {
+    "id": 2,
+    "source": "gmail",
+    "sender": "Training & Placement Cell",
+    "text": "Subject: Resume submission\nResume submission for the Data Analyst internship closes this Thursday 5:00 PM. Please update your CV on the portal. Takes about 45 minutes."
+  },
+  {
+    "id": 3,
+    "source": "whatsapp",
+    "sender": "ISE 2029 Batch Group",
+    "text": "guys!! tech society meeting tomorrow 6:30pm at TSG, everyone has to come, will be around 1 hr"
+  },
+  {
+    "id": 4,
+    "source": "whatsapp",
+    "sender": "Hall Friends",
+    "text": "anyone up for football on Saturday evening? 5 pm at the hall ground"
+  },
+  {
+    "id": 5,
+    "source": "linkedin",
+    "sender": "Alpha Capital Quant Club",
+    "text": "Quant Challenge 2026: registrations close in 2 days at 11:59 PM. Registration takes ~30 min. Great for internship profiles!"
+  },
+  {
+    "id": 6,
+    "source": "gmail",
+    "sender": "Dept of Computer Science",
+    "text": "Subject: Guest lecture\nGuest lecture on Generative AI in industry, tomorrow 4:30 PM to 5:30 PM, Technology Students Gymkhana. Open to all."
+  },
+  {
+    "id": 7,
+    "source": "whatsapp",
+    "sender": "Random Group",
+    "text": "Free pizza at the canteen!!! First come first served lol"
+  }
+]
