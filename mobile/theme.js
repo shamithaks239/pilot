@@ -17,3 +17,11 @@ export const kindStyle = {
   work: { bg: "#DDF6E6", bar: "#22C55E", label: "FOCUS WORK" },
   meal: { bg: "#ECEEF2", bar: "#9CA3AF", label: "MEAL" },
 };
+
+// One badge style per message source
+export const sourceStyle = {
+  gmail: { bg: "#FDE8E8", fg: "#DC2626", label: "GMAIL" },
+  whatsapp: { bg: "#DCF7E3", fg: "#16A34A", label: "WHATSAPP" },
+  linkedin: { bg: "#E0EEFF", fg: "#0A66C2", label: "LINKEDIN" },
+  manual: { bg: "#ECEEF2", fg: "#4B5563", label: "TYPED BY YOU" },
+};

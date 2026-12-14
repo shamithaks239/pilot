@@ -28,3 +28,22 @@ export function dayLabel(offset, d) {
   if (offset === -1) return "Yesterday";
   return DAYS[d.getDay()];
 }
+
+// "2026-12-11" -> a Date at local midnight
+export function fromISO(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(y, m - 1, d);
+}
+
+// "2026-12-11" -> "Fri 11 Dec"
+export function prettyISO(iso) {
+  const d = fromISO(iso);
+  return `${DAYS[d.getDay()].slice(0, 3)} ${d.getDate()} ${MONTHS[d.getMonth()]}`;
+}
+
+// "2026-12-11" -> 1 (tomorrow), 0 (today), 3 (in 3 days)
+export function daysFromToday(iso) {
+  const now = new Date();
+  const todayMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.round((fromISO(iso) - todayMidnight) / 86400000);
+}

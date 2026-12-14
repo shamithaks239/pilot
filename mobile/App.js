@@ -2,6 +2,8 @@ import { useState } from "react";
 import { View, Text, TouchableOpacity, StyleSheet, StatusBar as RNStatusBar } from "react-native";
 import { StatusBar } from "expo-status-bar";
 import TodayScreen from "./screens/TodayScreen";
+import InboxScreen from "./screens/InboxScreen";
+import AddScreen from "./screens/AddScreen";
 import { colors } from "./theme";
 
 const TABS = [
@@ -10,18 +12,15 @@ const TABS = [
   { key: "add", label: "Add", icon: "➕" },
 ];
 
-// Temporary screen until Part 7
-function ComingSoon({ title }) {
-  return (
-    <View style={styles.soon}>
-      <Text style={styles.soonText}>{title} screen comes in Part 7</Text>
-    </View>
-  );
-}
-
 export default function App() {
   const [tab, setTab] = useState("today");
   const [dayOffset, setDayOffset] = useState(0);
+
+  // Used by the Add screen: jump to the day that changed
+  function showPlanFor(offset) {
+    setDayOffset(offset);
+    setTab("today");
+  }
 
   return (
     <View style={styles.container}>
@@ -34,8 +33,8 @@ export default function App() {
 
       <View style={styles.body}>
         {tab === "today" ? <TodayScreen dayOffset={dayOffset} onChangeDay={setDayOffset} /> : null}
-        {tab === "inbox" ? <ComingSoon title="Inbox" /> : null}
-        {tab === "add" ? <ComingSoon title="Add" /> : null}
+        {tab === "inbox" ? <InboxScreen /> : null}
+        {tab === "add" ? <AddScreen onViewPlan={showPlanFor} /> : null}
       </View>
 
       <View style={styles.tabBar}>
@@ -56,8 +55,6 @@ const styles = StyleSheet.create({
   headerTitle: { fontSize: 20, fontWeight: "bold", color: colors.primary },
   headerSub: { fontSize: 12, color: colors.sub },
   body: { flex: 1 },
-  soon: { flex: 1, alignItems: "center", justifyContent: "center" },
-  soonText: { color: colors.sub },
   tabBar: { flexDirection: "row", backgroundColor: colors.card, paddingTop: 8, paddingBottom: 16, borderTopWidth: 1, borderTopColor: "#E5E7EB" },
   tab: { flex: 1, alignItems: "center" },
   tabIcon: { fontSize: 20 },
