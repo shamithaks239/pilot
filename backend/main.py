@@ -213,3 +213,19 @@ def explain_plan(date_str: Optional[str] = Query(None, alias="date")):
         ai = False
     EXPLAIN_CACHE[key] = text
     return {"text": text, "ai": ai}
+
+def _warm_up():
+    try:
+        sync()
+    except Exception as e:
+        print("Auto-sync skipped:", e)
+    try:
+        ask_text("Reply with the single word OK.", "OK")
+        print("Model warmed up")
+    except Exception as e:
+        print("Warm-up skipped:", e)
+
+
+@app.on_event("startup")
+def startup():
+    threading.Thread(target=_warm_up, daemon=True).start()

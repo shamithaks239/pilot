@@ -9,6 +9,7 @@ def _chat(system_prompt, user_prompt, as_json):
     payload = {
         "model": MODEL,
         "stream": False,
+        "keep_alive": "20m",
         "options": {"temperature": 0.1},
         "messages": [
             {"role": "system", "content": system_prompt},

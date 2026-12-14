@@ -1,12 +1,25 @@
 import { API_URL } from "./config";
 
+let baseUrl = API_URL;
+
+export function getBaseUrl() {
+  return baseUrl;
+}
+
+export function setBaseUrl(value) {
+  let v = value.trim().replace(/\/+$/, "");
+  if (!v.startsWith("http")) v = "http://" + v;
+  if (!/:\d+$/.test(v)) v = v + ":8000";
+  baseUrl = v;
+}
+
 async function request(path, options = {}, timeoutMs = 15000) {
   // Stop waiting if the server takes too long
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
 
   try {
-    const res = await fetch(`${API_URL}${path}`, {
+      const res = await fetch(`${baseUrl}${path}`, {
       ...options,
       headers: { "Content-Type": "application/json" },
       signal: controller.signal,
